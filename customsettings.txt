@@ -1,0 +1,8 @@
+Custom:WelcomeMessage
+Welcome to CampusHub Config Center
+Custom:Owner
+Infrastructure Team
+Custom:Mode
+Training
+Portal:Building
+Innovation Center
